@@ -1,0 +1,32 @@
+
+Sep-11 Practical Task :-
+Q1. Write a java program to display message "This is first java program".
+Q2. Write a java program to input all basic data types and print its output.
+
+Q 3. Write a java program to enter two numbers and perform all arithmetic operations. 
+
+Q 4. Write a java program to enter length and breadth of a rectangle and find its area.
+Formula - area= length * breadth;
+ 
+Q 5. Write a java program to enter radius of a circle and find its diameter,area and circumference.
+Formula :-
+diameter=2 * radius;
+circumference = 2 * 3.14 * radius; area = 3.14 * radius * radius;
+
+Sep-12 Practical Task :-
+
+Q6. Write a java program to enter length in centimeter and convert into meter and kilometer.
+Q7. Write a java program to enter temperature in Fahrenheit and convert to Celsius.
+Formula :- cel = (fah - 32) * 5 / 9;
+Q8. Write a java program to enter temperature in Celsius and convert it into Fahrenheit.
+Formula :- fah = (cel * 9 / 5) + 32;
+Q9. Write a java program to enter two angles of a triangle and find the third angle. 
+Q10. Write a java program to calculate area of an equilateral triangle.
+
+Sep-13	Practical Task :-
+
+Q11. Write a java program to enter marks of five subjects and calculate total marks and percentage.
+Q12. Write a java program to calculate the simple intrest. 
+Q13. Write a java program to calculate the compound intrest.
+Q14. Write a java program swap two number using third variable.
+Q15. Write a java program swap two number without using third variable.
